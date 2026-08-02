@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GSAP Scroll Animations Demo</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero__content">
+      <span class="hero__eyebrow">Full-Stack Developer</span>
+      <h1 class="hero__title">Soufiane<br><em>Elfahfouhi</em></h1>
+      <p class="hero__subtitle">Building web experiences that feel alive.</p>
+      <a href="#work" class="btn">See the Work</a>
+    </div>
+    <div class="hero__scroll-indicator">
+      <span>Scroll</span>
+      <div class="hero__line"></div>
+    </div>
+  </section>
+
+  <!-- STATS COUNTER SECTION -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats__grid">
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">0</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="98">0</span>
+          <span class="stat-label">PageSpeed Score</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="5">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FADE-IN CARDS SECTION -->
+  <section class="work" id="work">
+    <div class="container">
+      <h2 class="section-title">Selected Work</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card__tag">WordPress · WooCommerce</div>
+          <h3 class="card__title">Setup Game</h3>
+          <p class="card__desc">High-performance gaming e-commerce store. Sub-1.5s load time.</p>
+          <a href="https://setupgame.ma" class="card__link" target="_blank">View Live ↗</a>
+        </div>
+        <div class="card">
+          <div class="card__tag">WordPress · ACF Pro</div>
+          <h3 class="card__title">AMG Building</h3>
+          <p class="card__desc">Custom real-estate portal with dynamic property listings.</p>
+          <a href="https://amg-building.com" class="card__link" target="_blank">View Live ↗</a>
+        </div>
+        <div class="card">
+          <div class="card__tag">WordPress · GSAP</div>
+          <h3 class="card__title">Alphafoundr</h3>
+          <p class="card__desc">Startup platform with scroll-triggered animations throughout.</p>
+          <a href="https://alphafoundr.com" class="card__link" target="_blank">View Live ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARALLAX SECTION -->
+  <section class="parallax">
+    <div class="parallax__layer parallax__layer--back"></div>
+    <div class="parallax__layer parallax__layer--mid"></div>
+    <div class="parallax__content">
+      <h2>Precision. Performance. Craft.</h2>
+      <p>Every pixel intentional. Every interaction purposeful.</p>
+    </div>
+  </section>
+
+  <!-- PINNED HORIZONTAL SECTION -->
+  <section class="pinned-wrapper">
+    <div class="pinned-container">
+      <div class="pinned-panel">
+        <h3>Custom WordPress Architecture</h3>
+        <p>Bricks Builder + ACF Pro + Custom PHP = fully tailored CMS experiences</p>
+      </div>
+      <div class="pinned-panel">
+        <h3>GSAP Animations</h3>
+        <p>ScrollTrigger-powered interactions that feel natural and premium</p>
+      </div>
+      <div class="pinned-panel">
+        <h3>PHP & Node.js APIs</h3>
+        <p>Clean REST APIs, MySQL databases, and back-end logic that scales</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/animations.js"></script>
+
+</body>
+</html>
